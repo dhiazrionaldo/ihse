@@ -1,16 +1,12 @@
-# ihse
+# iHSE (v1) — Mobile HSE App
 
-A new Flutter project.
+The first version of the iHSE Flutter app for health, safety and environment reporting, with QR-code scanning of equipment and a bottom-tab dashboard. It has been replaced by [iHSE 2.0 Mobile](https://github.com/dhiazrionaldo/ihse-2.0_mobile).
 
-## Getting Started
+**Stack:** Flutter · Dart · qr_code_scanner · convex_bottom_bar · percent_indicator · Codemagic CI
 
-This project is a starting point for a Flutter application.
+```bash
+flutter pub get
+flutter run
+```
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+> Archived. See iHSE 2.0 for the current version.
